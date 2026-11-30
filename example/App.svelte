@@ -306,6 +306,12 @@
 	<ExamplePortal title="15. Experiment sign">
 		<ExperimentSign />
 	</ExamplePortal>
+
+	<ExamplePortal title="16. Range slider">
+		<div class="panel">
+			<input type="range" min="0" max="100" />
+		</div>
+	</ExamplePortal>
 </main>
 
 <style>

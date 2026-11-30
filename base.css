@@ -124,7 +124,6 @@ input:focus {
 
 /* Checkbox */
 input[type="checkbox"] {
-    -webkit-appearance: none;
     appearance: none;
     margin: 0;
     color: white;
@@ -160,7 +159,6 @@ input[type="checkbox"]:focus {
 
 /* Range slider */
 input[type="range"] {
-    -webkit-appearance: none;
     appearance: none;
     background: rgba(255, 255, 255, 0.2);
     outline: none;
@@ -171,7 +169,6 @@ input[type="range"] {
 }
 
 input[type="range"]::-webkit-slider-thumb {
-    -webkit-appearance: none;
     appearance: none;
     width: 20px;
     height: 20px;
@@ -179,8 +176,9 @@ input[type="range"]::-webkit-slider-thumb {
     border-radius: 50%;
     border: none;
     cursor: pointer;
-    margin-top: -5px;
     box-shadow: var(--bulb-shadow);
+    /* Track height minus thumb height divided by two */
+    margin-top: calc((8px - 20px) / 2);
 }
 
 input[type="range"]::-moz-range-thumb {
