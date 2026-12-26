@@ -63,7 +63,13 @@
 		padding: var(--content-margin);
 	}
 
-	.collapsible-toggle:hover {
+	@media (hover: hover) {
+		.collapsible-toggle:hover {
+			opacity: 0.5;
+		}
+	}
+
+	.collapsible-toggle:active {
 		opacity: 0.5;
 	}
 

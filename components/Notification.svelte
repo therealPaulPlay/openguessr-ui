@@ -95,7 +95,13 @@
 		transition: opacity 250ms ease;
 	}
 
-	.clickable-text:hover {
+	@media (hover: hover) {
+		.clickable-text:hover {
+			opacity: 0.5;
+		}
+	}
+
+	.clickable-text:active {
 		opacity: 0.5;
 	}
 

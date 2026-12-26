@@ -18,11 +18,14 @@
     --content-shadow-color: var(--brand-color-shadow);
 }
 
-.standard-button:hover {
-    filter: brightness(70%);
+@media (hover: hover) {
+    .standard-button:hover {
+        filter: brightness(70%);
+    }
 }
 
 .standard-button:active {
+    filter: brightness(70%);
     transform: scale(0.95);
 }
 
@@ -166,6 +169,12 @@
     transition: opacity 250ms ease;
 }
 
-.tooltip-close:hover {
+@media (hover: hover) {
+    .tooltip-close:hover {
+        opacity: 0.5;
+    }
+}
+
+.tooltip-close:active {
     opacity: 0.5;
 }

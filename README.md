@@ -232,7 +232,7 @@ Use `100ms`, `150ms`, `250ms`, `500ms` or `1000ms`.
 
 ### Hover effects
 
-Elements with hover styling should get darker when hovered, never brighter. For mobile, many `:hover` effects should also be applied when `:active`.
+Elements with hover styling should get darker when hovered, never brighter. Wrap `:hover` effects in `@media (hover: hover)`, since browsers keep `:hover` applied after a tap/touch. For mobile, many of these effects should also be applied when `:active`.
 
 ## Components
 

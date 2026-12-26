@@ -85,7 +85,13 @@
 		cursor: pointer;
 	}
 
-	.clickable:hover {
+	@media (hover: hover) {
+		.clickable:hover {
+			opacity: 0.5;
+		}
+	}
+
+	.clickable:active {
 		opacity: 0.5;
 	}
 </style>
